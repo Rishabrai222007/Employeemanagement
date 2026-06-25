@@ -1,0 +1,27 @@
+
+> employee-management-system@1.0.0 dev
+> concurrently "npm run dev --workspace server" "npm run dev --workspace client"
+
+[1] 
+[1] > employee-management-client@1.0.0 dev
+[1] > vite --host 0.0.0.0
+[1] 
+[0] 
+[0] > employee-management-api@1.0.0 dev
+[0] > nodemon src/server.js
+[0] 
+[0] [33m[nodemon] 3.1.14[39m
+[0] [33m[nodemon] to restart at any time, enter `rs`[39m
+[0] [33m[nodemon] watching path(s): *.*[39m
+[0] [33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[0] [32m[nodemon] starting `node src/server.js`[39m
+[1] 11:04:32 pm [vite] (client) Re-optimizing dependencies because lockfile has changed
+[1] 
+[1]   VITE v8.1.0  ready in 943 ms
+[1] 
+[1]   ➜  Local:   http://localhost:5173/
+[1]   ➜  Network: http://172.30.212.180:5173/
+[1]   ➜  Network: http://192.168.1.5:5173/
+[0] MongoDB URI not set. Using in-memory sample data.
+[0] Employee Management API running on http://localhost:5000
+[0] [31m[nodemon] app crashed - waiting for file changes before starting...[39m
